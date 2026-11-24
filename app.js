@@ -54,3 +54,4 @@ console.log(student3.institute);
 console.log(Object.getPrototypeOf(student1));
 
 
+console.log(student1.__proto__);
